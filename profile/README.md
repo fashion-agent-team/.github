@@ -90,7 +90,7 @@
 
 ## 🏗 아키텍처
 
-<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/architecture-v10.png" width="100%" alt="심청이 아키텍처: 폰 앱 → 강사님 프록시 → Tailscale Funnel(HTTPS) → 젯슨 안 Nginx → (HTTP·내부망) gateway(단일 진입점) → agent → MCP 서버 다섯(앱 서버 젯슨: mcp-schedule, mcp-closet / 모델 서버 젯슨: mcp-weather, mcp-clothes-state, mcp-face-check), 요청 한 번의 흐름 ①~⑦"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/architecture-v11.png" width="100%" alt="심청이 아키텍처: 폰 앱 → 강사님 프록시 → Tailscale Funnel(HTTPS) → 젯슨 안 Nginx → (HTTP·내부망) gateway(단일 진입점) → agent → MCP 서버 다섯(앱 서버 젯슨: mcp-schedule, mcp-closet / 모델 서버 젯슨: mcp-weather, mcp-clothes-state, mcp-face-check), 요청 한 번의 흐름 ①~⑦"/></p>
 
 - **MCP 서버는 데이터만 돌려주고**, "이 옷이 오늘 맞는가" 같은 판단은 agent가 맡아요
 - agent는 말을 의도로 나눠 옷 추천·옷 확인·날씨·얼굴·옷장은 정해진 순서(코드)로 도구를 부르고, 일정 넣기·지우기 같은 나머지만 GPT가 도구를 골라요
